@@ -17,9 +17,11 @@
 >
 > 🌐 Live demo: https://jhdehao.github.io/runotion/
 
-### [Conch](https://github.com/JHdehao/Conch) &nbsp;·&nbsp; `Swift`
-> Drive Claude Code, Codex, and multi-host coding agents from your iPhone over plain SSH — no relay, no account.
-> 在 iPhone 上通过普通 SSH 驱动 Claude Code / Codex 等多主机编程 agent —— 无需中继、无需账号。
+### [Conch](https://github.com/JHdehao/Conch) &nbsp;·&nbsp; `Swift` · `Rust`
+> iPhone-first SSH engineering workstation & built-in AI operator to drive Claude Code, Codex, and multi-host servers — with an optional zero-Electron desktop companion.
+> 以 iPhone 为主角的原生 SSH 工程工作站与内置超级助手，无需中继直连服务器并编排 Claude Code / Codex，附带可选零 Electron 桌面伴侣。
+>
+> 🌐 Website: https://jhdehao.github.io/Conch/
 
 ### [Verso](https://github.com/JHdehao/Verso) &nbsp;·&nbsp; `Safari Extension`
 > A Safari extension that translates web pages in place with Apple's on-device Translation framework (iOS 26.4+).
